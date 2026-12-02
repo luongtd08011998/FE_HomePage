@@ -6,8 +6,6 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Tải ứng dụng CSKH - Công ty TNHH Cấp nước Tóc Tiên (iOS & Android)",
-  description:
-    "Tải ứng dụng chăm sóc khách hàng Công ty TNHH Cấp nước Tóc Tiên chính thức trên Apple App Store và Google Play Store. Quét mã QR tự động nhận diện thiết bị.",
 };
 
 interface PageProps {

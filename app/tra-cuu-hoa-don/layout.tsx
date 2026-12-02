@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 
-export const metadata: Metadata = {
-  description: "Đăng nhập và tra cứu hóa đơn tiền nước",
-};
+export const metadata: Metadata = {};
 
 export default function TraCuuHoaDonLayout({
   children,

@@ -9,7 +9,6 @@ const PAGE_IMAGES = [
 
 export const metadata: Metadata = {
   title: "Thông báo hợp quy",
-  description: "Thông báo công bố hợp quy của Công ty TNHH Cấp nước Tóc Tiên.",
 };
 
 /**
