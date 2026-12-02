@@ -14,8 +14,11 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "CẤP NƯỚC TÓC TIÊN",
-  description: "Đọc tin tức nhanh, chính xác và cập nhật nhất",
+  title: "Công ty TNHH Cấp nước Tóc Tiên",
+  openGraph: {
+    title: "Công ty TNHH Cấp nước Tóc Tiên",
+    siteName: "Công ty TNHH Cấp nước Tóc Tiên",
+  },
   icons: {
     icon: "/logocty1.jpg",
   },

@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Hướng dẫn sử dụng App CSKH CNTOCTIEN - Cấp Nước Tóc Tiên",
+  title: "Hướng dẫn sử dụng App CSKH CNTOCTIEN - Công ty TNHH Cấp nước Tóc Tiên",
   description:
     "Tài liệu hướng dẫn chi tiết từng bước cài đặt, đăng nhập, tra cứu hóa đơn, thanh toán VietQR, báo cáo sự cố và quản lý hồ sơ trên ứng dụng CSKH CNTOCTIEN.",
 };
